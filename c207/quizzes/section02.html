@@ -12,7 +12,8 @@
 
       <div class="top-nav">
             <a class="back-link" href="../index.html">← All Sections</a>
-            <a class="back-link notes" href="../notes/section02.html" target="_blank" rel="noopener">📄 Section 2 Notes</a>
+            <a class="back-link notes" href="../notes/section02.html" target="_blank" rel="noopener">📄 Section 2
+                  Notes</a>
       </div>
 
       <header>
@@ -146,9 +147,9 @@
                         q: "Put the steps for calculating a decision tree's expected value (EV) for one option in the correct order.",
                         items: [
                               { text: "Calculate each payoff (profit per unit × demand)", order: 0 },
-                              { text: "Step 1: Multiply the favorable payoff by the favorable probability", order: 1 },
-                              { text: "Step 2: Multiply the unfavorable payoff by the unfavorable probability", order: 2 },
-                              { text: "Step 3: Add the results of Steps 1 and 2 to get the expected value", order: 3 },
+                              { text: "Multiply the favorable payoff by the favorable probability", order: 1 },
+                              { text: "Multiply the unfavorable payoff by the unfavorable probability", order: 2 },
+                              { text: "Add the two weighted payoffs to get the expected value", order: 3 },
                               { text: "Compare options and choose the highest expected value", order: 4 }
                         ],
                         explanation: "Payoffs come first (e.g., campus: 1,800 × $2.20 = $3,960 and 900 × $2.20 = $1,980). Then EV = (favorable payoff × favorable probability) + (unfavorable payoff × unfavorable probability) = ($3,960 × 70%) + ($1,980 × 30%) = <strong>$3,366.00</strong>. Probabilities for an option must total 100%, and the tool is done by hand or formula (no Excel on the OA).",
@@ -163,7 +164,7 @@
                               "Changing diet habits could change demand for menu items",
                               "Non-financial factors such as emerging competitors or delays opening are not captured by the EV",
                               "Probabilities that add up to 100% make the tree invalid"],
-                        correctSet: [0,1,2,3],
+                        correctSet: [0, 1, 2, 3],
                         explanation: "A limitation is any factor that can influence the decision that the analysis did not consider. Each input has one: <strong>profit per unit</strong> (raw material costs), <strong>probability</strong> (layoffs), <strong>demand</strong> (diet habits). The tree itself only gives a financial EV, so competitors, delays and market shifts must be disclosed. Probabilities totaling 100% is a requirement, not a flaw.",
                         mnemonic: "💡 Memory tip: <strong>P-P-D + N:</strong> <strong>P</strong>rofit/unit, <strong>P</strong>robability, <strong>D</strong>emand each have limits, plus <strong>N</strong>on-financial factors."
                   },
@@ -220,19 +221,6 @@
                         ],
                         explanation: "Hypotheses first, then alpha (0.05 = 95% confidence), then the test statistic versus the critical value, and finally the p-value versus alpha. The two comparisons must agree. If they don't, recheck for E-notation (E-34 is tiny) or the absolute value of t.",
                         mnemonic: "💡 Memory tip: <strong>Hypothesize, Alpha, Statistic, P: H-A-S-P.</strong> Say it with a <strong>HASP</strong> you lock before opening the data."
-                  },
-
-                  {
-                        type: 'ms',
-                        q: "Which conditions should be met before running these hypothesis tests? (Select all that apply.)",
-                        opts: ["The sample size is 30 or more",
-                              "The sample is selected at random",
-                              "The population must contain more than one million items",
-                              "Every value in the data set must be positive",
-                              "The data must come from exactly two groups"],
-                        correctSet: [0,1],
-                        explanation: "The course's rules: a <strong>random</strong> sample with <strong>n ≥ 30</strong>. Population size, positive values and exactly two groups are not requirements (ANOVA uses three or more groups). Non-random samples can bias the result in a way no p-value can fix.",
-                        mnemonic: "💡 Memory tip: <strong>30 and Random: 'Thirty, Random.'</strong> A sample that isn't random is a survey of your friends."
                   },
 
                   {
@@ -293,7 +281,7 @@
                               "ANOVA",
                               "Simple linear regression",
                               "Logistic regression"],
-                        correctSet: [0,1,2],
+                        correctSet: [0, 1, 2],
                         explanation: "Chi-square, t-tests (1- and 2-sample) and ANOVA find a significant <strong>difference</strong>. Regression (simple, multiple, logistic, time series) finds a significant <strong>relationship</strong>. Mixing the words up is a classic exam trap, and a bar chart suits the difference tests.",
                         mnemonic: "💡 Memory tip: <strong>Difference = Chi, T, A-nova; Relationship = Regression.</strong> <strong>R</strong>elationship goes with <strong>R</strong>egression."
                   },
@@ -332,32 +320,6 @@
                         correct: 0,
                         explanation: "ANOVA only says a difference exists somewhere; the <strong>post hoc</strong> test finds WHERE. Only the Monday pairs are below 0.05 (Monday averaged about $2,537 versus $2,869 to $3,043 for the other days), so target Monday. p = .778 for Tuesday-Wednesday is far above 0.05.<div style='overflow-x:auto'><table style='border-collapse:collapse;margin:.8rem auto;font-size:.88rem'><tr><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>p-values</th><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>Tuesday</th><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>Wednesday</th><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>Thursday</th></tr><tr><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>Monday</th><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#D1FAE5;font-weight:700'>0.002</td><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#D1FAE5;font-weight:700'>0.009</td><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#D1FAE5;font-weight:700'>0.032</td></tr><tr><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>Tuesday</th><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#EEF1F6;font-weight:400'></td><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#EEF1F6;font-weight:400'>0.778</td><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#EEF1F6;font-weight:400'>0.239</td></tr><tr><th style='border:1px solid #C8D1E4;padding:.35rem .7rem;background:#E6ECF8'>Wednesday</th><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#EEF1F6;font-weight:400'></td><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#EEF1F6;font-weight:400'></td><td style='border:1px solid #C8D1E4;padding:.35rem .7rem;text-align:center;background:#EEF1F6;font-weight:400'>0.43</td></tr></table></div>",
                         mnemonic: "💡 Memory tip: <strong>ANOVA = 'something differs'; post hoc = 'who'.</strong> Look for the <strong>green</strong> cells in the grid."
-                  },
-
-                  {
-                        type: 'tf',
-                        q: "True or False: Blue Owl's booth/counter split of 66/34 was NOT significantly different from the expected 70/30 split (χ² = 0.762, critical value 3.841).",
-                        opts: ["True",
-                              "False"],
-                        correct: 0,
-                        explanation: "True. 0.762 is less than 3.841 (p ≈ 0.38 &gt; 0.05), so fail to reject the null: the 70/30 plan can stay. <strong>Chi-square</strong> compares observed versus expected <strong>counts</strong> of categories (one-way = one population; two-way = two).",
-                        mnemonic: "💡 Memory tip: <strong>C = Count, Compare, Category.</strong> Chi-square counts what <strong>happened</strong> versus what you <strong>expected</strong>."
-                  },
-
-                  {
-                        type: 'dd',
-                        q: "Match each question to the hypothesis test that answers it.",
-                        cols: ["1-sample t-test", "2-sample t-test", "ANOVA", "Chi-square"],
-                        items: [
-                              { text: "Is average daily revenue different from the $2,250 standard?", answer: "1-sample t-test" },
-                              { text: "Is average ticket-resolution time different from the 8-hour service target?", answer: "1-sample t-test" },
-                              { text: "Do Team A and Team B resolve help-desk tickets at different average speeds?", answer: "2-sample t-test" },
-                              { text: "Does average page-load time differ across Chrome, Safari and Edge?", answer: "ANOVA" },
-                              { text: "Is the share of tickets by channel (email, chat, phone) different from the expected 50/30/20?", answer: "Chi-square" },
-                              { text: "Is the 66/34 booth versus counter split different from the planned 70/30?", answer: "Chi-square" }
-                        ],
-                        explanation: "<strong>Means</strong>: one group vs a standard → 1-sample t; two groups → 2-sample t; three or more → ANOVA (F statistic, then post hoc). <strong>Counts in categories</strong> → chi-square.<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 262' role='img' aria-label='Flowchart for choosing a test: counts use chi-square, means use t-tests or ANOVA, relationships use regression' style='display:block;width:100%;max-width:480px;height:auto;margin:.8rem auto .3rem;background:#F7F9FD;border:1px solid #C8D1E4;border-radius:8px'><rect x='165' y='10' width='150' height='32' rx='8' fill='#EAF0FC' stroke='#2563EB' stroke-width='1.5'/><text x='240' y='31' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>What are you testing?</text><line x1='240' y1='42' x2='70' y2='70' stroke='#5C677D' stroke-width='1.5'/><line x1='240' y1='42' x2='240' y2='70' stroke='#5C677D' stroke-width='1.5'/><line x1='240' y1='42' x2='410' y2='70' stroke='#5C677D' stroke-width='1.5'/><rect x='10' y='70' width='120' height='44' rx='8' fill='#FEF3C7' stroke='#B45309' stroke-width='1.5'/><text x='70' y='88' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>Counts in</text><text x='70' y='105' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>categories</text><rect x='145' y='70' width='190' height='44' rx='8' fill='#EAF0FC' stroke='#2563EB' stroke-width='1.5'/><text x='240' y='88' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>Means (averages)</text><text x='240' y='105' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>of numbers</text><rect x='350' y='70' width='120' height='44' rx='8' fill='#EDE9FE' stroke='#7C3AED' stroke-width='1.5'/><text x='410' y='88' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>Relationship:</text><text x='410' y='105' font-size='12.5' fill='#1A2035' text-anchor='middle' font-weight='700'>predict Y from X</text><line x1='70' y1='114' x2='70' y2='132' stroke='#5C677D' stroke-width='1.5'/><line x1='240' y1='114' x2='240' y2='132' stroke='#5C677D' stroke-width='1.5'/><line x1='410' y1='114' x2='410' y2='132' stroke='#5C677D' stroke-width='1.5'/><rect x='10' y='132' width='120' height='118' rx='8' fill='#FEF3C7' stroke='#B45309' stroke-width='1.5'/><text x='70' y='154' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='700'>Chi-square</text><text x='70' y='174' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='400'>observed vs</text><text x='70' y='191' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='400'>expected counts</text><text x='70' y='214' font-size='12.5' fill='#1A2035' text-anchor='middle' font-weight='400'>one-way: 1 group</text><text x='70' y='231' font-size='12.5' fill='#1A2035' text-anchor='middle' font-weight='400'>two-way: 2 groups</text><rect x='145' y='132' width='190' height='118' rx='8' fill='#EAF0FC' stroke='#2563EB' stroke-width='1.5'/><text x='240' y='154' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='400'>1 group vs a target</text><text x='240' y='171' font-size='13' fill='#2563EB' text-anchor='middle' font-weight='700'>→ 1-sample t-test</text><text x='240' y='192' font-size='13' fill='#1A2035' text-anchor='middle' font-weight='400'>2 groups, same thing</text><text x='240' y='209' font-size='13' fill='#2563EB' text-anchor='middle' font-weight='700'>→ 2-sample t-test</text><text x='240' y='230' font-size='13' fill='#2563EB' text-anchor='middle' font-weight='700'>3+ groups → ANOVA</text><text x='240' y='245' font-size='12.5' fill='#1A2035' text-anchor='middle' font-weight='400'>(then post hoc)</text><rect x='350' y='132' width='120' height='118' rx='8' fill='#EDE9FE' stroke='#7C3AED' stroke-width='1.5'/><text x='410' y='154' font-size='13' fill='#7C3AED' text-anchor='middle' font-weight='700'>1 X → simple</text><text x='410' y='175' font-size='13' fill='#7C3AED' text-anchor='middle' font-weight='700'>2+ X → multiple</text><text x='410' y='196' font-size='13' fill='#7C3AED' text-anchor='middle' font-weight='700'>yes/no Y →</text><text x='410' y='213' font-size='13' fill='#7C3AED' text-anchor='middle' font-weight='700'>logistic</text><text x='410' y='238' font-size='11.5' fill='#1A2035' text-anchor='middle' font-weight='400'>time as X → time series</text></svg>",
-                        mnemonic: "💡 Memory tip: <strong>1 → 1, 2 → 2, 3+ → ANOVA, Counts → Chi.</strong> <strong>A</strong> in ANOVA = <strong>A</strong>nother group (3 or more)."
                   },
 
                   {
@@ -424,23 +386,9 @@
                   },
 
                   {
-                        type: 'ms',
-                        q: "For a simple (OLS) regression task, which items from Excel's Summary Output should you report? (Select all that apply.)",
-                        opts: ["R Square",
-                              "The p-value for the X variable",
-                              "The two coefficients (intercept and slope)",
-                              "Observations (sample size)",
-                              "The p-value for the intercept",
-                              "The residual output table"],
-                        correctSet: [0,1,2,3],
-                        explanation: "Report <strong>R Square</strong> (fit), the <strong>X variable's p-value</strong> (the bottom one, for significance), the two <strong>coefficients</strong> (to write y = mx + b) and <strong>Observations</strong> (count of one column). Skip the intercept's p-value and the residuals.",
-                        mnemonic: "💡 Memory tip: <strong>R-P-C-O:</strong> <strong>R</strong>² fit, <strong>P</strong>-value of X, <strong>C</strong>oefficients, <strong>O</strong>bservations."
-                  },
-
-                  {
                         type: 'dd',
                         q: "Match each scatter plot to the type of spread it shows.",
-                        cols: ["Homoscedastic (even spread, like a pencil)", "Heteroscedastic (changing spread, like an ice cream cone)"],
+                        cols: ["Homoscedastic", "Heteroscedastic"],
                         items: [
                               { text: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 84' role='img' aria-label='Scatter plot with an even, band-shaped spread' style='display:block;width:150px;height:84px;background:#fff;border:1px solid #CBD5E9;border-radius:6px'><line x1='10' y1='42' x2='140' y2='42' stroke='#5C677D' stroke-width='1.2' stroke-dasharray='4 3'/><circle cx='14' cy='35.2' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='18.2' cy='43.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='22.4' cy='51.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='26.6' cy='49.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='30.8' cy='39' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='35' cy='51.5' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='39.2' cy='45.6' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='43.4' cy='39.1' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='47.7' cy='29.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='51.9' cy='48.6' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='56.1' cy='33.1' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='60.3' cy='49.6' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='64.5' cy='43.2' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='68.7' cy='48.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='72.9' cy='47' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='77.1' cy='52.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='81.3' cy='33.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='85.5' cy='38.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='89.7' cy='36.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='93.9' cy='36.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='98.1' cy='44.6' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='102.3' cy='35' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='106.6' cy='39.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='110.8' cy='41' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='115' cy='38.5' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='119.2' cy='44.4' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='123.4' cy='49.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='127.6' cy='52.8' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='131.8' cy='51.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='136' cy='54.6' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/></svg>", answer: "Homoscedastic (even spread, like a pencil)" },
                               { text: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 84' role='img' aria-label='Scatter plot rising with an even spread' style='display:block;width:150px;height:84px;background:#fff;border:1px solid #CBD5E9;border-radius:6px'><line x1='10' y1='67.5' x2='140' y2='18.1' stroke='#5C677D' stroke-width='1.2' stroke-dasharray='4 3'/><circle cx='14' cy='62.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='18.2' cy='67.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='22.4' cy='59.2' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='26.6' cy='66.1' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='30.8' cy='62.6' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='35' cy='56.1' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='39.2' cy='56.4' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='43.4' cy='50.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='47.7' cy='46.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='51.9' cy='56.8' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='56.1' cy='43.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='60.3' cy='43.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='64.5' cy='46.8' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='68.7' cy='47.2' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='72.9' cy='38.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='77.1' cy='46.9' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='81.3' cy='40.1' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='85.5' cy='37.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='89.7' cy='42.5' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='93.9' cy='29.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='98.1' cy='40.8' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='102.3' cy='30.4' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='106.6' cy='34.4' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='110.8' cy='30.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='115' cy='29' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='119.2' cy='25.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='123.4' cy='31.2' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='127.6' cy='22.1' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='131.8' cy='21.3' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/><circle cx='136' cy='15.7' r='2.6' fill='#2563EB' stroke='none' stroke-width='1.5'/></svg>", answer: "Homoscedastic (even spread, like a pencil)" },
@@ -470,7 +418,7 @@
                               "Autocorrelation: in a time series, each point is influenced by the previous one",
                               "Binary bias: the dependent variable only has two values",
                               "Post hoc drift: p-values change after an ANOVA"],
-                        correctSet: [0,1],
+                        correctSet: [0, 1],
                         explanation: "<strong>Multicollinearity</strong> (predictors overlap, which is why 'total experience' replaced 'tenure' alongside 'training') and <strong>autocorrelation</strong> (time series data). A binary outcome simply calls for logistic regression, and post hoc drift isn't a thing.",
                         mnemonic: "💡 Memory tip: <strong>Multi = Many X's tangled; Auto = Auto-follow the last point.</strong> Predictors should be <strong>independent</strong>, not twins."
                   },
@@ -505,14 +453,14 @@
 
                   {
                         type: 'ms',
-                        q: "Which outcomes are suited to logistic regression (a binary dependent variable)? (Select all that apply.)",
+                        q: "Which outcomes are suited to logistic regression? (Select all that apply.)",
                         opts: ["Whether a customer renews or cancels",
                               "Whether a loan defaults or is repaid",
                               "Whether an email is spam or not spam",
                               "Whether a candidate passes or fails an exam",
                               "Monthly revenue in dollars",
                               "Time to resolve a ticket in hours"],
-                        correctSet: [0,1,2,3],
+                        correctSet: [0, 1, 2, 3],
                         explanation: "Logistic regression predicts a <strong>binary</strong> (yes/no, 0/1) outcome. Dollars and hours are continuous, so they use simple or multiple linear regression.",
                         mnemonic: "💡 Memory tip: <strong>Two outcomes → Logistic.</strong> If the answer fits on a <strong>light switch</strong> (on/off), it's logistic."
                   },
