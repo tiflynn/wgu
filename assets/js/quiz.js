@@ -99,11 +99,10 @@ function renderMC(q){
   const wrap=document.getElementById('interactionZone');
   wrap.innerHTML='<div class="options" id="optList"></div>';
   const list=document.getElementById('optList');
-  const letters=['A','B','C','D','E','F','G','H'];
   q.opts.forEach((opt,i)=>{
     const btn=document.createElement('button');
     btn.className='opt';
-    btn.innerHTML=`<span class="letter">${letters[i]}</span><span>${opt}</span>`;
+    btn.innerHTML=`<span class="letter">${String.fromCharCode(65+i)}</span><span>${opt}</span>`;
     btn.onclick=()=>handleMC(i,q);
     list.appendChild(btn);
   });
@@ -132,12 +131,11 @@ function renderMS(q){
   const wrap=document.getElementById('interactionZone');
   wrap.innerHTML='<div class="options" id="optList"></div><button class="ms-submit" id="msBtn" disabled>Submit Answers</button>';
   const list=document.getElementById('optList');
-  const letters=['A','B','C','D','E','F','G','H'];
   const selected=new Set();
   q.opts.forEach((opt,i)=>{
     const btn=document.createElement('button');
     btn.className='opt';
-    btn.innerHTML=`<span class="letter">${letters[i]}</span><span>${opt}</span>`;
+    btn.innerHTML=`<span class="letter">${String.fromCharCode(65+i)}</span><span>${opt}</span>`;
     btn.onclick=()=>{
       if(selected.has(i)){selected.delete(i);btn.classList.remove('selected');}
       else{selected.add(i);btn.classList.add('selected');}
