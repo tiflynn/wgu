@@ -127,7 +127,13 @@
           0</text><text x='450' y='214' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>Union = sum
           − overlap</text>
       </svg>
-    </section>
+    
+    <!-- added from the gap audit -->
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Low-probability events</h3>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 136' role='img' aria-label='People overrate dramatic risks, underrate common ones and ignore rare catastrophes' style='display:block;width:100%;max-width:600px;height:auto;margin:.8rem auto;background:#F7F9FD;border:1px solid #C8D1E4;border-radius:8px'><rect x='10.0' y='10' width='186.66666666666666' height='116' rx='6' fill='#DBE7FE' stroke='#2563EB' stroke-width='2'/><text x='103.33333333333333' y='41.0' font-size='16' fill='#2563EB' text-anchor='middle' font-weight='700'>Overrated</text><text x='103.33333333333333' y='63.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>dramatic but rare:</text><text x='103.33333333333333' y='85.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>plane crashes,</text><text x='103.33333333333333' y='107.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>lightning</text><rect x='206.66666666666666' y='10' width='186.66666666666666' height='116' rx='6' fill='#D1FAE5' stroke='#059669' stroke-width='2'/><text x='300.0' y='41.0' font-size='16' fill='#059669' text-anchor='middle' font-weight='700'>Underrated</text><text x='300.0' y='63.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>common and quiet:</text><text x='300.0' y='85.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>car crashes,</text><text x='300.0' y='107.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>drowning</text><rect x='403.3333333333333' y='10' width='186.66666666666666' height='116' rx='6' fill='#EDE9FE' stroke='#7C3AED' stroke-width='2'/><text x='496.66666666666663' y='41.0' font-size='16' fill='#7C3AED' text-anchor='middle' font-weight='700'>Ignored</text><text x='496.66666666666663' y='63.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>rare but huge:</text><text x='496.66666666666663' y='85.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>&quot;that will never</text><text x='496.66666666666663' y='107.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>happen&quot;</text></svg>
+    <div class="formula-card"><div class="formula-name">Black swan</div><div class="formula-meaning">A <strong>low-probability but possible</strong> event that can upend a society or economy, such as the 2004 Indian Ocean tsunami (the term comes from Nassim Taleb's book).</div></div>
+    <div class="formula-card"><div class="formula-name">Defense: robustness</div><div class="formula-meaning">You cannot predict a black swan, so be able to <strong>absorb and adapt</strong>: keep a surplus (savings) and build flexible habits.</div></div>
+  </section>
 
     <!-- ============================================================ -->
     <section class="section top-anchor" id="combine">
@@ -245,7 +251,17 @@
         <li>Formulas (not emphasized): nPr = n! ÷ (n − r)! and nCr = n! ÷ (r! × (n − r)!). The instructor said
           combinations are not a focus of the objective assessment.</li>
       </ul>
-    </section>
+    
+    <!-- added from the gap audit -->
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Bayes' theorem: reversing a conditional</h3>
+    <div class="formula-card"><div class="formula-name">When you need it</div><div class="formula-eq">P(A | B) = P(A) × P(B | A) ÷ total P(B)</div><div class="formula-meaning">You know P(defective <em>given</em> machine) but want P(machine <em>given</em> defective). Draw a tree with a round number of items, then divide the branch you care about by <strong>all</strong> branches that show the evidence.</div></div>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 292' role='img' aria-label='Probability tree for two machines: 20 of 32 defective parts come from machine B' style='display:block;width:100%;max-width:600px;height:auto;margin:.8rem auto;background:#F7F9FD;border:1px solid #C8D1E4;border-radius:8px'><rect x='225' y='10' width='150' height='44' rx='6' fill='#DBE7FE' stroke='#2563EB' stroke-width='2'/><text x='300.0' y='38.0' font-size='16' fill='#2563EB' text-anchor='middle' font-weight='700'>1,000 parts</text><path d='M300 54 L150 90 M300 54 L450 90' stroke='#5C677D' stroke-width='2' fill='none'/><rect x='60' y='90' width='180' height='54' rx='6' fill='#D1FAE5' stroke='#059669' stroke-width='2'/><text x='150.0' y='112.0' font-size='16' fill='#059669' text-anchor='middle' font-weight='700'>Machine A</text><text x='150.0' y='134.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>600 parts (60%)</text><rect x='360' y='90' width='180' height='54' rx='6' fill='#EDE9FE' stroke='#7C3AED' stroke-width='2'/><text x='450.0' y='112.0' font-size='16' fill='#7C3AED' text-anchor='middle' font-weight='700'>Machine B</text><text x='450.0' y='134.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>400 parts (40%)</text><path d='M150 144 L80 184 M150 144 L220 184 M450 144 L380 184 M450 144 L520 184' stroke='#5C677D' stroke-width='2' fill='none'/><rect x='20' y='184' width='126' height='54' rx='6' fill='#FFEDD5' stroke='#C2410C' stroke-width='2'/><text x='83.0' y='206.0' font-size='16' fill='#C2410C' text-anchor='middle' font-weight='700'>Defective</text><text x='83.0' y='228.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>12</text><rect x='157' y='184' width='126' height='54' rx='6' fill='#D1FAE5' stroke='#059669' stroke-width='2'/><text x='220.0' y='206.0' font-size='16' fill='#059669' text-anchor='middle' font-weight='700'>Good</text><text x='220.0' y='228.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>588</text><rect x='317' y='184' width='126' height='54' rx='6' fill='#FFEDD5' stroke='#C2410C' stroke-width='2'/><text x='380.0' y='206.0' font-size='16' fill='#C2410C' text-anchor='middle' font-weight='700'>Defective</text><text x='380.0' y='228.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>20</text><rect x='454' y='184' width='126' height='54' rx='6' fill='#EDE9FE' stroke='#7C3AED' stroke-width='2'/><text x='517.0' y='206.0' font-size='16' fill='#7C3AED' text-anchor='middle' font-weight='700'>Good</text><text x='517.0' y='228.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>380</text><text x='300' y='272' font-size='16' fill='#2563EB' text-anchor='middle' font-weight='700'>Of 32 defective parts, 20 came from B: 20 ÷ 32 = 62.5%</text></svg>
+    <div class="callout tip"><strong>Video example:</strong> the same method shows that 3.8% of millionaires who earned their money did not finish high school (30 of 800 in a group of 1,000).</div>
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Counting permutations and combinations</h3>
+    <div class="table-scroll"><table class="compare-table"><tr><th></th><th>Order matters?</th><th>Formula (n things, choose x)</th><th>10 choose 3</th><th>Excel</th></tr><tr><td>Permutation</td><td>Yes</td><td>n! ÷ (n − x)!</td><td>720</td><td>PERMUT</td></tr><tr><td>Combination</td><td>No</td><td>n! ÷ (x! (n − x)!)</td><td>120</td><td>COMBIN</td></tr></table></div>
+    <div class="formula-card"><div class="formula-name">Probability from combinations</div><div class="formula-meaning">10 members, 3 identical prizes: 120 possible winner groups. Groups with both Maria and Carlos: one spot left for 8 people = 8. So the chance both win is 8 ÷ 120 = <strong>6.67%</strong>.</div></div>
+    <div class="callout tip">The instructor said counting problems are not a focus of the assessment. Know the difference first.</div>
+  </section>
 
     <!-- ============================================================ -->
     <section class="section top-anchor" id="center">
@@ -364,7 +380,11 @@
         <strong>Takeaway:</strong> the median is the most robust center, the mode shows what happens most, and the mean
         needs a measure of spread beside it (usually the standard deviation).
       </div>
-    </section>
+    
+    <!-- added from the gap audit -->
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Descriptive vs. inferential statistics</h3>
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 136' role='img' aria-label='Descriptive statistics summarize data; inferential statistics generalize from a sample' style='display:block;width:100%;max-width:600px;height:auto;margin:.8rem auto;background:#F7F9FD;border:1px solid #C8D1E4;border-radius:8px'><rect x='10.0' y='10' width='285.0' height='116' rx='6' fill='#DBE7FE' stroke='#2563EB' stroke-width='2'/><text x='152.5' y='41.0' font-size='16' fill='#2563EB' text-anchor='middle' font-weight='700'>Descriptive</text><text x='152.5' y='63.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>summarizes the data</text><text x='152.5' y='85.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>you have: mean,</text><text x='152.5' y='107.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>median, range, graphs</text><rect x='305.0' y='10' width='285.0' height='116' rx='6' fill='#D1FAE5' stroke='#059669' stroke-width='2'/><text x='447.5' y='41.0' font-size='16' fill='#059669' text-anchor='middle' font-weight='700'>Inferential</text><text x='447.5' y='63.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>uses a sample to draw</text><text x='447.5' y='85.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>conclusions about a</text><text x='447.5' y='107.0' font-size='16' fill='#1A2035' text-anchor='middle' font-weight='400'>population: t-test, ANOVA</text></svg>
+  </section>
 
     <!-- ============================================================ -->
     <section class="section top-anchor" id="spread">
@@ -454,7 +474,11 @@
         <strong>Result:</strong> variance = 22,120,000 ÷ 6 = <strong>3,686,667</strong>; SD = √3,686,667 =
         <strong>$1,920.07</strong>. Squaring is why variance looks "too big".
       </div>
-    </section>
+    
+    <!-- added from the gap audit -->
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Choosing a graph</h3>
+    <div class="table-scroll"><table class="compare-table"><tr><th>You want to show</th><th>Use</th></tr><tr><td>How one set of numbers is distributed</td><td>Histogram</td></tr><tr><td>Median, quartiles and spread; compare groups</td><td>Box plot</td></tr><tr><td>Amounts across categories</td><td>Bar chart</td></tr><tr><td>Parts of a whole</td><td>Pie chart</td></tr><tr><td>Change over time</td><td>Line chart</td></tr><tr><td>Relationship between two numbers</td><td>Scatter plot</td></tr></table></div>
+  </section>
 
     <!-- ============================================================ -->
     <section class="section top-anchor" id="box">
@@ -862,7 +886,13 @@
           need. Expect normal-distribution problems. You will not run a regression in Excel.</li>
         <li><strong>Bring:</strong> a whiteboard and a <strong>dry-erase</strong> marker (not permanent).</li>
       </ul>
-    </section>
+    
+    <!-- added from the gap audit -->
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Misuse of statistics</h3>
+    <div class="table-scroll"><table class="compare-table"><tr><th>Misuse</th><th>What goes wrong</th><th>Fix</th></tr><tr><td>Measurement (sampling) bias</td><td>Sample is small, convenient or unlike the population</td><td>Random, representative, large enough</td></tr><tr><td>Information bias</td><td>Who asks or how it is worded bends the answer</td><td>Neutral questions, anonymity</td></tr><tr><td>Association read as causation</td><td>A link is reported as a cause</td><td>Say "associated with"; run an experiment to test cause</td></tr><tr><td>Faulty operationalization</td><td>Concepts not clearly defined or coded</td><td>Define measures and coding in advance</td></tr><tr><td>Misleading display or average</td><td>Cut-off axis, cherry-picked dates, mean distorted by outliers</td><td>Start axes honestly; report median and spread</td></tr></table></div>
+    <h3 style="font-size:1.1rem;font-weight:600;margin:1.5rem 0 .6rem">Judging a statistic</h3>
+    <div class="formula-card"><div class="formula-name">Ask five things</div><div class="formula-meaning">Who produced it and why? How big and random was the sample? How was each thing defined and measured? Is this the right statistic for this data? Does it show association or claim cause? (This checklist combines course ideas with general knowledge.)</div></div>
+  </section>
 
   </div>
 

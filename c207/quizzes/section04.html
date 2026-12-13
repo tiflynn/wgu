@@ -705,6 +705,66 @@
                         mnemonic: "💡 Memory tip: <strong>ISO asks \"Is it followed?\" Lean Six Sigma asks \"Is it improving?\"</strong> Adherence vs. improvement."
                   },
 
+                  // ══ ADDED FROM THE GAP AUDIT ══════════
+                  {
+                        type: "tf",
+                        q: "Control limits are set from the customer's specifications.",
+                        opts: ["True", "False"],
+                        correct: 1,
+                        explanation: "Control limits are calculated from the <strong>process data</strong> (mean ± 3 SD). Specifications come from the customer or management.",
+                        mnemonic: "💡 Memory tip: Control = <strong>voice of the process</strong>."
+                  },
+                  {
+                        type: "mc",
+                        q: "A filling process stays inside its control limits, yet many bottles fall short of the customer's required volume. What does this mean?",
+                        opts: ["It is stable but does not meet specifications, so the process needs improving", "It is out of control", "The control limits should be replaced by the specification", "Special cause variation is certain"],
+                        correct: 0,
+                        explanation: "<strong>In control</strong> means predictable, not necessarily good enough. Improve the process, for example with Six Sigma.",
+                        mnemonic: "💡 Memory tip: <strong>Stable is not the same as capable.</strong>"
+                  },
+                  {
+                        type: "dd",
+                        q: "Match each DMAIC phase to the PDCA step it lines up with.",
+                        cols: ["Plan", "Do", "Check and Act"],
+                        items: [
+                            { text: "Define", answer: "Plan" },
+                            { text: "Measure", answer: "Plan" },
+                            { text: "Analyze", answer: "Plan" },
+                            { text: "Improve", answer: "Do" },
+                            { text: "Control", answer: "Check and Act" }
+                        ],
+                        explanation: "<strong>Plan</strong> covers the first three phases, <strong>Do</strong> is Improve, and <strong>Check and Act</strong> go with Control.",
+                        mnemonic: "💡 Memory tip: <strong>3 – 1 – 1.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "Which person counts as an internal customer?",
+                        opts: ["A colleague who uses the report you prepare", "A shopper buying your product", "A competitor studying your prices", "An outside supplier selling you parts"],
+                        correct: 0,
+                        explanation: "Anyone inside the organization who receives your work is your customer.",
+                        mnemonic: "💡 Memory tip: If they <strong>receive</strong> your output, they are your customer."
+                  },
+                  {
+                        type: "mc",
+                        q: "Why can consistently exceeding customer expectations be risky?",
+                        opts: ["It adds cost customers will not pay for and soon becomes expected", "It always breaks ISO rules", "It lowers quality control limits", "It removes the need for suppliers"],
+                        correct: 0,
+                        explanation: "Extras raise operating cost and reset what customers expect.",
+                        mnemonic: "💡 Memory tip: Today's surprise is tomorrow's <strong>demand</strong>."
+                  },
+                  {
+                        type: "dd",
+                        q: "Match each department to its view of quality.",
+                        cols: ["Logistics", "Production", "Purchasing", "Administration"],
+                        items: [
+                            { text: "Right order to the right place at the right time", answer: "Logistics" },
+                            { text: "On-time output with few returns for defects", answer: "Production" },
+                            { text: "Suppliers deliver on time with few defects", answer: "Purchasing" },
+                            { text: "Timely, efficient office processes", answer: "Administration" }
+                        ],
+                        explanation: "Each function measures quality differently, but all must align around the <strong>customer</strong>.",
+                        mnemonic: "💡 Memory tip: <strong>Move, make, buy, support.</strong>"
+                  },
 
             ];
 

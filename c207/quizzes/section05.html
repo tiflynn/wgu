@@ -632,6 +632,65 @@
                         mnemonic: "💡 Memory tip: <strong>Invest ÷ Income saved per year = Years.</strong> The answer must be a length of time."
                   },
 
+                  // ══ ADDED FROM THE GAP AUDIT ══════════
+                  {
+                        type: "mc",
+                        q: "In a set of 40 exam scores, 29 are below yours. Using (number below + 0.5) ÷ total × 100 and rounding down, what is your percentile rank?",
+                        opts: ["73rd", "74th", "72nd", "29th"],
+                        correct: 0,
+                        explanation: "(29 + 0.5) ÷ 40 × 100 = 73.75, rounded <strong>down</strong> to the 73rd.",
+                        mnemonic: "💡 Memory tip: Percentiles always round <strong>down</strong>."
+                  },
+                  {
+                        type: "ord",
+                        q: "Place the steps for finding a percentile rank in order.",
+                        items: [
+                            { text: "Count the scores below the score", order: 0 },
+                            { text: "Add 0.5 to that count", order: 1 },
+                            { text: "Divide by the total number of scores", order: 2 },
+                            { text: "Multiply by 100", order: 3 },
+                            { text: "Round down", order: 4 }
+                        ],
+                        explanation: "Below, plus half, over total, times 100, down.",
+                        mnemonic: "💡 Memory tip: <strong>Below, half, divide, hundred, down.</strong>"
+                  },
+                  {
+                        type: "tf",
+                        q: "The top scorer in a class is at the 100th percentile.",
+                        opts: ["True", "False"],
+                        correct: 1,
+                        explanation: "The 100th percentile is <strong>not possible</strong>. It would mean you are in the top 0%.",
+                        mnemonic: "💡 Memory tip: You cannot score above <strong>yourself</strong>."
+                  },
+                  {
+                        type: "mc",
+                        q: "What does core inflation leave out of the CPI?",
+                        opts: ["Food and energy", "Housing and medical care", "Clothing and vehicles", "Imported goods"],
+                        correct: 0,
+                        explanation: "Food and energy prices <strong>swing sharply</strong>, so removing them shows the underlying trend.",
+                        mnemonic: "💡 Memory tip: <strong>Core</strong> removes what you <strong>eat</strong> and <strong>burn</strong>."
+                  },
+                  {
+                        type: "mc",
+                        q: "Why would a union contract tie wages to the CPI?",
+                        opts: ["So pay keeps up with inflation", "So pay follows company profit", "So wages stay fixed for the whole contract", "So workers share in stock price gains"],
+                        correct: 0,
+                        explanation: "If prices rise and pay does not, workers are paid <strong>less</strong> in purchasing power.",
+                        mnemonic: "💡 Memory tip: <strong>CPI up, pay up.</strong>"
+                  },
+                  {
+                        type: "dd",
+                        q: "Sort each example under business intelligence or knowledge management.",
+                        cols: ["Business intelligence", "Knowledge management"],
+                        items: [
+                            { text: "A dashboard of weekly sales by region", answer: "Business intelligence" },
+                            { text: "A report that spots falling margins", answer: "Business intelligence" },
+                            { text: "A searchable library of past fixes", answer: "Knowledge management" },
+                            { text: "Experts documenting how they solve problems", answer: "Knowledge management" }
+                        ],
+                        explanation: "BI works from <strong>data</strong>; KM keeps and shares <strong>know-how</strong>. (General knowledge, added for the objective.)",
+                        mnemonic: "💡 Memory tip: <strong>BI = numbers, KM = know-how.</strong>"
+                  },
 
             ];
 

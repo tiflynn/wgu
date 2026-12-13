@@ -572,6 +572,127 @@
                         mnemonic: "💡 Memory tip: <strong>Z is the universal translator:</strong> miles, dollars or hours all become 'steps from average.'"
                   },
 
+                  // ══ ADDED FROM THE GAP AUDIT ══════════
+                  {
+                        type: "mc",
+                        q: "Why do many people fear flying more than driving, even though driving is riskier?",
+                        opts: ["Dramatic, rare events get more attention than common, quiet ones", "Flying causes more deaths per mile", "Driving risk cannot be measured", "Probability does not apply to travel"],
+                        correct: 0,
+                        explanation: "We <strong>overemphasize dramatic low-probability events</strong> and underrate common ones.",
+                        mnemonic: "💡 Memory tip: <strong>Headlines are not odds.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "What is a black swan event?",
+                        opts: ["A low-probability but possible event with a huge impact", "An event with a probability of exactly zero", "A common event that is easy to predict", "An outlier caused by a typing error"],
+                        correct: 0,
+                        explanation: "It is unlikely, <strong>not impossible</strong>, and can upend an economy or society.",
+                        mnemonic: "💡 Memory tip: People once thought black swans <strong>could not exist</strong>."
+                  },
+                  {
+                        type: "mc",
+                        q: "Which is the best preparation for black swan events?",
+                        opts: ["Robustness: keep reserves and be able to adapt", "Ignore them because they are unlikely", "Plan only around the most recent year", "Predict their exact date"],
+                        correct: 0,
+                        explanation: "Surplus such as savings and flexible habits make you <strong>robust</strong>.",
+                        mnemonic: "💡 Memory tip: Dinosaurs were adapted, not <strong>adaptable</strong>."
+                  },
+                  {
+                        type: "mc",
+                        q: "Machine A makes 70% of parts with 1% defective. Machine B makes 30% with 4% defective. A part is defective. What is the probability it came from B?",
+                        opts: ["About 63%", "4%", "30%", "1.2%"],
+                        correct: 0,
+                        explanation: "Per 1,000 parts: A gives 700 × 1% = 7 defects, B gives 300 × 4% = 12. So 12 ÷ 19 = <strong>63%</strong>. 4% answers the reverse question, P(defective given B).",
+                        mnemonic: "💡 Memory tip: <strong>Tree, count, divide by all the evidence.</strong>"
+                  },
+                  {
+                        type: "ord",
+                        q: "Place the steps for a Bayes problem in order.",
+                        items: [
+                            { text: "Draw first branches with the starting probabilities", order: 0 },
+                            { text: "Add second branches with the conditional probabilities", order: 1 },
+                            { text: "Multiply along each path", order: 2 },
+                            { text: "Add every path that shows the observed evidence", order: 3 },
+                            { text: "Divide the path you care about by that total", order: 4 }
+                        ],
+                        explanation: "Bayes = <strong>one path ÷ all paths with the evidence</strong>.",
+                        mnemonic: "💡 Memory tip: <strong>Branch, branch, multiply, add, divide.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "How many ways can a president and a treasurer be chosen from 5 people?",
+                        opts: ["20", "10", "25", "5"],
+                        correct: 0,
+                        explanation: "Order matters because the roles differ: 5 × 4 = <strong>20</strong> permutations. 10 would be the combinations.",
+                        mnemonic: "💡 Memory tip: <strong>Titles make order matter.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "How many different 2-person teams can be formed from 5 people?",
+                        opts: ["10", "20", "25", "7"],
+                        correct: 0,
+                        explanation: "Order does not matter: 5! ÷ (2! × 3!) = <strong>10</strong>.",
+                        mnemonic: "💡 Memory tip: A <strong>team</strong> has no first place."
+                  },
+                  {
+                        type: "mc",
+                        q: "3 of 5 employees are picked at random for a training course. What is the probability that both Ana and Ben are picked?",
+                        opts: ["30%", "40%", "60%", "10%"],
+                        correct: 0,
+                        explanation: "Total groups: 10. Groups with both: 1 spot left among 3 others = 3. 3 ÷ 10 = <strong>30%</strong>.",
+                        mnemonic: "💡 Memory tip: <strong>Lock the two in, count what is left.</strong>"
+                  },
+                  {
+                        type: "dd",
+                        q: "Sort each activity as descriptive or inferential statistics.",
+                        cols: ["Descriptive", "Inferential"],
+                        items: [
+                            { text: "Reporting the average of last month's orders", answer: "Descriptive" },
+                            { text: "Drawing a histogram of the ages of current staff", answer: "Descriptive" },
+                            { text: "Using 200 surveyed customers to judge what all customers prefer", answer: "Inferential" },
+                            { text: "Testing whether a sample shows a significant difference", answer: "Inferential" }
+                        ],
+                        explanation: "<strong>Descriptive</strong> summarizes what you have; <strong>inferential</strong> generalizes beyond it.",
+                        mnemonic: "💡 Memory tip: <strong>Describe</strong> the sample, <strong>infer</strong> the population."
+                  },
+                  {
+                        type: "dd",
+                        q: "Match each need to the best graph.",
+                        cols: ["Histogram", "Box plot", "Bar chart", "Line chart"],
+                        items: [
+                            { text: "See the distribution of wait times", answer: "Histogram" },
+                            { text: "Compare median and quartiles across teams", answer: "Box plot" },
+                            { text: "Compare complaint counts across product types", answer: "Bar chart" },
+                            { text: "Track monthly sales over two years", answer: "Line chart" }
+                        ],
+                        explanation: "Pick the graph from the <strong>question</strong>: distribution, spread, category or time.",
+                        mnemonic: "💡 Memory tip: <strong>Histogram = shape, box = quartiles, bar = categories, line = time.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "A chart of sales starts its vertical axis at 990 so a rise from 1,000 to 1,010 looks enormous. What is the problem?",
+                        opts: ["A misleading display exaggerates a small change", "Sampling bias", "Faulty probability rule", "The data is ordinal"],
+                        correct: 0,
+                        explanation: "A cut-off axis makes a <strong>1%</strong> change look huge.",
+                        mnemonic: "💡 Memory tip: Read the <strong>axis</strong> first."
+                  },
+                  {
+                        type: "mc",
+                        q: "Interviewers count 'satisfied' employees, but each interviewer decides alone what 'satisfied' means. Which misuse is this?",
+                        opts: ["Faulty operationalization", "Association versus causation", "Black swan neglect", "Systematic sampling"],
+                        correct: 0,
+                        explanation: "Concepts must be <strong>defined before</strong> data is collected, or results are inconsistent.",
+                        mnemonic: "💡 Memory tip: <strong>Define it before you count it.</strong>"
+                  },
+                  {
+                        type: "ms",
+                        q: "Which questions help you evaluate a reported statistic? Select all that apply.",
+                        opts: ["Who produced it and why?", "How large and random was the sample?", "How was the thing measured and defined?", "Is it the right statistic for this data?", "Does it agree with what I already believe?", "Is it shown with many decimal places?"],
+                        correctSet: [0, 1, 2, 3],
+                        explanation: "Judge the <strong>source, sample, measurement and method</strong>, not how precise or agreeable it looks.",
+                        mnemonic: "💡 Memory tip: <strong>Who, how many, how measured, right tool.</strong>"
+                  },
+
             ];
 
             initQuiz(questions, 'Section 3');
