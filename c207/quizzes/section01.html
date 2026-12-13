@@ -633,6 +633,117 @@
                         mnemonic: "💡 Memory tip: <strong>Aim before you fire.</strong> A perfect model that answers the wrong question is still wrong."
                   },
 
+                  // ══ ADDED FROM THE GAP AUDIT ══════════
+                  {
+                        type: "dd",
+                        q: "Match each description to one of the three Vs of big data.",
+                        cols: ["Volume", "Velocity", "Variety"],
+                        items: [
+                            { text: "A retailer stores billions of transaction records", answer: "Volume" },
+                            { text: "Card fraud must be spotted while the purchase is happening", answer: "Velocity" },
+                            { text: "One system handles videos, emails and social media posts", answer: "Variety" }
+                        ],
+                        explanation: "<strong>Volume</strong> is how much, <strong>velocity</strong> is how fast, <strong>variety</strong> is how many formats.",
+                        mnemonic: "💡 Memory tip: <strong>Amount, speed, kinds.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "A lender wants to judge borrowers using their friends' social media posts and their phone records. Which big data concern does this raise most directly?",
+                        opts: ["Privacy", "Storage capacity", "Data velocity", "Reliability of the warehouse hardware"],
+                        correct: 0,
+                        explanation: "Broadening data to social media, shopping and phone records raises significant <strong>privacy</strong> issues.",
+                        mnemonic: "💡 Memory tip: If it feels like snooping, it is a <strong>privacy</strong> issue."
+                  },
+                  {
+                        type: "ms",
+                        q: "Which belong to the fuller definition of data mining? Select all that apply.",
+                        opts: ["Uses data collected during normal business", "Looks for previously unknown relationships", "Needs positive, verifiable outcomes", "Deploys predictive models on new data", "Starts by running a controlled experiment", "Only confirms a hypothesis already chosen"],
+                        correctSet: [0, 1, 2, 3],
+                        explanation: "Data mining explores <strong>existing business data</strong> for unknown patterns, then proves its worth on <strong>new data</strong>. It is not an experiment or a hypothesis test.",
+                        mnemonic: "💡 Memory tip: <strong>Old data, new patterns, proven on new data.</strong>"
+                  },
+                  {
+                        type: "ord",
+                        q: "Place the data mining stages in order.",
+                        items: [
+                            { text: "Data accumulates from normal business", order: 0 },
+                            { text: "Explore it for previously unknown patterns", order: 1 },
+                            { text: "Build a predictive model", order: 2 },
+                            { text: "Score new data with the model", order: 3 },
+                            { text: "Treat cases differently based on their scores", order: 4 }
+                        ],
+                        explanation: "You find patterns in historical data, build a model, score current data and then <strong>act</strong>. The work is not done until the model is deployed.",
+                        mnemonic: "💡 Memory tip: <strong>Collect, explore, build, score, act.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "A data mining model says: IF a member visits twice a week AND has a loyalty card, THEN predict renewal. Which technique typically produces rules in this form?",
+                        opts: ["Decision tree", "Linear regression", "Break-even analysis", "A control chart"],
+                        correct: 0,
+                        explanation: "<strong>Decision trees</strong> produce <strong>IF-THEN</strong> rules. Regression produces formulas.",
+                        mnemonic: "💡 Memory tip: A <strong>tree</strong> branches on IFs."
+                  },
+                  {
+                        type: "dd",
+                        q: "Match each question to the part of the RRV check it tests.",
+                        cols: ["Reliability", "Relevance", "Validity"],
+                        items: [
+                            { text: "Is the source trustworthy and free of bias?", answer: "Reliability" },
+                            { text: "Does this evidence bear on the question being decided?", answer: "Relevance" },
+                            { text: "Does the conclusion follow without a logical fallacy?", answer: "Validity" }
+                        ],
+                        explanation: "Critical thinking checks <strong>reliability, relevance and validity</strong> of evidence.",
+                        mnemonic: "💡 Memory tip: <strong>Trust it, does it matter, does it follow.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "A firm has accurate figures showing its snack sells very well in its home country and concludes the snack will succeed abroad. What is the main weakness?",
+                        opts: ["The evidence is reliable but not relevant to the new market", "The figures are too recent", "The conclusion needs a triple-blind study", "The data is structured rather than unstructured"],
+                        correct: 0,
+                        explanation: "Accurate evidence can still be <strong>irrelevant</strong>. This is the Barbie-in-China mistake: success at home does not show appeal elsewhere.",
+                        mnemonic: "💡 Memory tip: True is not the same as <strong>relevant</strong>."
+                  },
+                  {
+                        type: "tf",
+                        q: "An argument can reach an invalid conclusion even when each of its premises is true.",
+                        opts: ["True", "False"],
+                        correct: 0,
+                        explanation: "A <strong>logical fallacy</strong> breaks the link between premises and conclusion.",
+                        mnemonic: "💡 Memory tip: All cats are animals, dogs are animals, so dogs are cats? <strong>No.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "Two delivery times in a dataset are far outside the usual range. What is the best way to handle them?",
+                        opts: ["Run the analysis with and without them and compare", "Delete them immediately", "Replace them with zero", "Change them to the average and say nothing"],
+                        correct: 0,
+                        explanation: "Examine outliers and <strong>analyze both ways</strong> to see how much they move the result.",
+                        mnemonic: "💡 Memory tip: <strong>With and without.</strong>"
+                  },
+                  {
+                        type: "mc",
+                        q: "A school compares test results for two existing classes that used different methods. Students were not randomly assigned. What kind of design is this?",
+                        opts: ["Quasi-experimental", "Controlled experiment", "Double-blind experiment", "A/B test with random assignment"],
+                        correct: 0,
+                        explanation: "Comparing groups under different conditions <strong>without random assignment</strong> is quasi-experimental, which is still observational.",
+                        mnemonic: "💡 Memory tip: <strong>Quasi = almost</strong>, but no random assignment."
+                  },
+                  {
+                        type: "mc",
+                        q: "A company has launched the solution its model recommended. What should it do next in the quantitative analysis approach?",
+                        opts: ["Monitor the results, since conditions may change", "Delete the model and its input data", "Stop collecting data", "Assume the results will hold permanently"],
+                        correct: 0,
+                        explanation: "After implementing, <strong>monitor closely</strong>. A changing economy or demand may require changes.",
+                        mnemonic: "💡 Memory tip: Launch is <strong>not</strong> the finish line."
+                  },
+                  {
+                        type: "mc",
+                        q: "A small team needs a quick, simple framework to weigh strengths, weaknesses, opportunities and threats. Which fits best?",
+                        opts: ["SWOT analysis", "A complex simulation", "Logistic regression", "A control chart"],
+                        correct: 0,
+                        explanation: "Choose a tool by the decision's <strong>goal, complexity, data availability and uncertainty</strong>. SWOT is a simple framework.",
+                        mnemonic: "💡 Memory tip: Simple question, <strong>simple tool</strong>."
+                  },
+
             ];
 
             initQuiz(questions, 'Section 1');
