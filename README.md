@@ -76,6 +76,7 @@ relative paths; the hub's question-count script keys off that `quizzes/` prefix.
 | 2 | Quantitative Statistical Tools |
 | 3 | Statistics as a Managerial Tool |
 | 4 | Quality Metrics and Tools |
+| 5 | Real-World Data-Driven Decisions |
 | 6 | Improving Organizational Performance |
 
 
