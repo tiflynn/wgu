@@ -38,6 +38,7 @@ root and is used by every course, so a fix lands once.
 │       └── formulas-memorize.html   Formulas to memorize
 ├── c207/
 │   ├── index.html          Course hub
+│   ├── definitions.html    Searchable glossary of terms to know
 │   ├── quizzes/section01.html …    One quiz per course section
 │   └── notes/section01.html …      Study notes per section
 └── docs/PROMPT.md          Reusable prompt for generating a new section quiz
@@ -78,6 +79,8 @@ relative paths; the hub's question-count script keys off that `quizzes/` prefix.
 | 4 | Quality Metrics and Tools |
 | 5 | Real-World Data-Driven Decisions |
 | 6 | Improving Organizational Performance |
+
+The course hub also links a [Definitions to Know](c207/definitions.html) reference page (220 terms across Sections 1–6).
 
 
 ---
